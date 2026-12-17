@@ -1,0 +1,51 @@
+---
+title: "Software"
+---
+
+Python libraries that I develop and release as open source.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### dataware
+A collection of machine learning utilities developed over the years,
+including tools for imbalanced-data classification and Plotly-based
+visualization.
+
+[Repository](https://github.com/taracchi/dataware) ·
+[Documentation](https://taracchi.github.io/dataware/)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### neuralgas
+Implementations of neural gas (NeuGas), Growing NeuGas and Random Neural
+Gas, for anomaly detection and dimensionality reduction.
+
+[Repository](https://github.com/taracchi/neuralgas)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### GAPy
+Python framework for genetic algorithms, with terminal monitoring of
+optimization runs. It is the basis of MantisGVS.
+
+[Repository](https://github.com/taracchi/gapy)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### MantisGVS
+Variable selection tool built on GAPy.
+
+[Repository](https://github.com/taracchi/mantisgvs)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### DataTap
+Python class for reading CSV, Excel, JSON and Parquet files, either in
+bulk for training or incrementally for inference, with detection of file
+changes.
+
+[Repository](https://github.com/taracchi/datatap)
+:::
+
+:::

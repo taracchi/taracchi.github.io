@@ -1,0 +1,15 @@
+---
+title: "Links"
+---
+
+## Personal links
+- [GitHub](github.com/taracchi)
+- [Scholar](https://scholar.google.it/citations?user=3H1X2pIAAAAJ&hl=it)
+- [ResearchGate](https://www.researchgate.net/profile/Marco-Vannucci?ev=hdr_xprf)
+- [LinkdIn](https://www.linkedin.com/in/marco-vannucci-444548182)
+
+
+## Institutions
+- Scuola Superiore Sant'Anna
+- TeCIP institute
+- ICT-COISP

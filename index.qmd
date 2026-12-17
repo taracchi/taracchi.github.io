@@ -1,0 +1,48 @@
+---
+title: "Marco Vannucci"
+about:
+  template: broadside
+  image: foto_marco_web.jpg
+  image-width: 12em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:marco.vannucci@santannapisa.it
+    - icon: github
+      text: GitHub
+      href: https://github.com/taracchi
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=3H1X2pIAAAAJ&hl=it
+
+---
+
+Marco Vannucci is a technical research manager at Scuola Superiore Sant’Anna, within the ICT-COISP center of the TeCIP Institute. He holds a degree in Computer Science from the University of Pisa and a PhD in Innovative Technologies (Perceptual Robotics) from Sant’Anna.
+
+His research applies Artificial Intelligence and Machine Learning to industrial problems, in both manufacturing and process industries, with a special interest in steelmaking. Over the last two decades he has taken part in more than 90 national and international funded projects, working on advanced data analytics, neural networks and fuzzy systems, deep learning, AI-based optimization and hybrid physics-ML modelling.
+
+He has authored more than 100 publications and serves as expert evaluator for EU-RFCS project proposals on factory-wide and environmental control.
+
+## Skills
+
+### AI and machine learning for industry
+Design and development of problem-oriented AI/ML solutions for process and product monitoring, control and optimization: neural networks, deep learning, fuzzy systems and hybrid physics-ML models, with a focus on steelmaking and manufacturing.
+
+### Data analysis and modelling
+Data mining and analytics to extract knowledge from industrial data and improve process performance, product quality and productivity. Imbalanced datasets, rare-event and anomaly detection, self-organizing maps and neural gas methods.
+
+### Optimization
+Standard and AI-based optimization algorithms, including genetic algorithms and variable selection.
+
+### Software development
+- Advanced Python and MATLAB, with working knowledge of Julia, C#, C++ and other languages.
+- Scientific stack: scikit-learn, pandas, SciPy, Keras. Visualization with Plotly, Matplotlib, Seaborn and Bokeh. Git, databases and Azure cloud services.
+- Software design, implementation and integration within research projects.
+
+### Research management
+- Leading research groups and coordinating research projects, from proposal writing for national and EU funding to delivery.
+- Scientific lead for Scuola Superiore Sant'Anna in an AI project with Vodafone Italia on virtualized network functions.
+- Expert evaluator for RFCS, Erasmus+ and PORFSE proposals.
+
+### Teaching and mentoring
+PhD course on machine learning fundamentals and Python (2019–2024), earlier courses in master programmes on steelmaking, and tutoring of graduate and master theses in AI, data mining and optimization.

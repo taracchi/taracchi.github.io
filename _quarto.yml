@@ -1,0 +1,30 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - software.qmd
+    - publications.qmd
+    - links.qmd
+
+website:
+  title: "Marco Vannucci"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: software.qmd
+        text: Software
+      - href: publications.qmd
+        text: Publications
+      - href: links.qmd
+        text: Links
+    right:
+      - icon: github
+        href: https://github.com/taracchi
+
+format:
+  html:
+    theme:
+      light: lumen
+      dark: darkly
+    toc: false
