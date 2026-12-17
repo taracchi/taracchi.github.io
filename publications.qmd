@@ -1,0 +1,8 @@
+---
+title: "Pubblicazioni"
+bibliography: scopus_biblio_marco_full.bib
+nocite: '@*'
+---
+
+::: {#refs}
+:::
